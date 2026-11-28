@@ -1,0 +1,10 @@
+profiles:
+  esp32s3:
+    fqbn: esp32:esp32:esp32s3
+    platforms:
+      - platform: esp32:esp32 (3.2.0)
+    libraries:
+      - TFT_eSPI.h
+      - SPI.h
+
+default_profile: esp32s3
